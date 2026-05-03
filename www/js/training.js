@@ -11,7 +11,7 @@ document.write(
 "<br>"+
 "<div class='row text-center'>"+
 
-"<img src='images\\'/>"+
+"<img src='images\\entrainementret.jpg'/>"+
 "</div>"+
 "</div>"
 );
