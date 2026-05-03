@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Entraineurs>
+  <Entraineur>
+     <Nom>Broscko</Nom>
+     <Prenom>Daniel</Prenom>
+  </Entraineur>
+  <Entraineur>
+     <Nom>Brouillard</Nom>
+     <Prenom>Kévin</Prenom>
+  </Entraineur>
+  <Entraineur>
+     <Nom>Malfait</Nom>
+     <Prenom>Valentin</Prenom>
+  </Entraineur>
+  <Entraineur>
+     <Nom>Libbrecht</Nom>
+     <Prenom>Nicolas</Prenom>
+  </Entraineur>
+</Entraineurs>

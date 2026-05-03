@@ -1,0 +1,18 @@
+06/10/2021 09:42:25 AM : user: athleticclubbeloeil-bernissartbe - command: head -n1 ~/logs/php-upgrader-7.0.csv
+06/11/2021 11:10:13 AM : user: athleticclubbeloeil-bernissartbe - command: cat ~/logs/php-upgrader-7.0.csv
+06/11/2021 11:10:14 AM : user: athleticclubbeloeil-bernissartbe - command: scp -t ~/logs/php-upgrader-7.0-filtered.csv
+06/11/2021 12:02:54 PM : user: athleticclubbeloeil-bernissartbe - command: head -n1 ~/logs/php-upgrader-7.0.csv
+06/12/2021 02:16:32 PM : user: athleticclubbeloeil-bernissartbe - command: head -n1 ~/logs/php-upgrader-7.0.csv
+06/15/2021 10:05:48 AM : user: athleticclubbeloeil-bernissartbe - command: head -n1 ~/logs/php-upgrader-7.0.csv
+06/15/2021 03:44:34 PM : user: athleticclubbeloeil-bernissartbe - command: head -n1 ~/logs/php-upgrader-7.0.csv
+06/16/2021 09:09:11 AM : user: athleticclubbeloeil-bernissartbe - command: cat ~/logs/php-upgrader-7.0.csv
+06/16/2021 09:09:12 AM : user: athleticclubbeloeil-bernissartbe - command: scp -t ~/logs/php-upgrader-7.0-filtered.csv
+06/16/2021 06:14:55 PM : user: athleticclubbeloeil-bernissartbe - command: ls /usr/local/bin/php7* | tail -n 1
+06/16/2021 06:14:56 PM : user: athleticclubbeloeil-bernissartbe - command: which nice
+06/16/2021 06:14:56 PM : user: athleticclubbeloeil-bernissartbe - command: cd ~/tmp && rm -Rf phpupgrader && mkdir -p phpupgrader && cd phpupgrader && wget -q https://squizlabs.github.io/PHP_CodeSniffer/phpcs.phar -O phpcs.phar && wget -q https://github.com/PHPCompatibility/PHPCompatibility/archive/9.3.5.tar.gz -O 9.3.5.tar.gz && tar -xzf 9.3.5.tar.gz && /usr/local/bin/php7.4 phpcs.phar -q --config-set installed_paths ~/tmp/phpupgrader/PHPCompatibility-9.3.5 > /dev/null && nice -n18 /usr/local/bin/php7.4 -d memory_limit=1G phpcs.phar --standard=PHPCompatibility --runtime-set testVersion 7.0 --report-width=200 --report=emacs --report-csv=~/logs/php-upgrader-7.0.csv --extensions=php --ignore='*.css','*.js','*tmp/phpupgrader/*' ~ && cd ~/tmp && rm -Rf phpupgrader
+12/12/2021 05:45:44 PM : user: athleticclubbeloeil-bernissartbe - command: ls /usr/local/bin/php7* | tail -n 1
+12/12/2021 05:45:45 PM : user: athleticclubbeloeil-bernissartbe - command: which nice
+12/12/2021 05:45:46 PM : user: athleticclubbeloeil-bernissartbe - command: stat /usr/lib/phpcs/phpcs.phar
+12/12/2021 05:45:46 PM : user: athleticclubbeloeil-bernissartbe - command: nice -n18 /usr/local/bin/php7.4 -d memory_limit=1G /usr/lib/phpcs/phpcs.phar --standard=PHPCompatibility --runtime-set testVersion 7.0 --report-width=200 --report=emacs --report-csv=~/logs/php-upgrader-7.0.csv --extensions=php --ignore='*.css','*.js','*tmp/phpupgrader/*' ~
+12/12/2021 05:45:49 PM : user: athleticclubbeloeil-bernissartbe - command: cat ~/logs/php-upgrader-7.0.csv
+12/12/2021 05:45:49 PM : user: athleticclubbeloeil-bernissartbe - command: scp -t ~/logs/php-upgrader-7.0-filtered.csv
