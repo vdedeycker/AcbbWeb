@@ -10,7 +10,7 @@ document.write(
         "<span style='color:yellow'>B</span>ernissart-" +
         "<span style='color:yellow'>B</span>eloeil " +
         "est une association sans but lucratif<br>" +
-        "dont le siège social est situé rue des Roches Rouges 31 à 7973 Beloeil-Grandglise." +
+        "dont le siège social est situé Chaussée Brunehaut 61, 7972 Quevaucamps." +
       "</span>" +
       "</span><br><br>" +
     "</div>" +
@@ -22,7 +22,7 @@ document.write(
 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\DB.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/brocsko_d.png'/>" +
       "</div>" +
       "<div class='col-md-7'>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Daniel Brocsko</i></div>" +
@@ -42,7 +42,7 @@ document.write(
 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\KV.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/brouillard_k.png'/>" +
       "</div>" +
       "<div class='col-md-7'>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Kevin Brouillard</i></div>" +
@@ -62,7 +62,7 @@ document.write(
 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\AB.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/breuse_a.png'/>" +
       "</div>" +
       "<div class='col-md-7'>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Anne Breuse</i></div>" +
@@ -82,7 +82,7 @@ document.write(
 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\photo.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/provisoire.png'/>" +
       "</div>" +
       "<div class='col-md-7'>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Grégory Depauw</i></div>" +
@@ -103,7 +103,7 @@ document.write(
     // Martine Boonaert 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\MB.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/boonaert_m.png'/>" +
       "</div>" +
       "<div class='col-md-7'><br>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Martine Boonaert</i></div>" +
@@ -113,7 +113,7 @@ document.write(
     // Sébastien Colmant-Midol 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\photo.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/provisoire.png'/>" +
       "</div>" +
       "<div class='col-md-7'><br>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Sébastien Colmant-Midol</i></div>" +
@@ -123,7 +123,7 @@ document.write(
     // Vincent Dedeycker 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\photo.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/provisoire.png'/>" +
       "</div>" +
       "<div class='col-md-7'><br>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Vincent Dedeycker</i></div>" +
@@ -133,7 +133,7 @@ document.write(
     // Xavier Flameng 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\photo.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/provisoire.png'/>" +
       "</div>" +
       "<div class='col-md-7'><br>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Xavier Flameng</i></div>" +
@@ -143,7 +143,7 @@ document.write(
     // Jean-Paul Wiseur 
     "<div class='row'>" +
       "<div class='col-md-5'>" +
-        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images\\JPW.png'/>" +
+        "<img class='pull-right' style='width:70%;max-width:80px; max-height:110px;' src='images/personnes/wiseur_jp.png'/>" +
       "</div>" +
       "<div class='col-md-7'><br>" +
         "<div class='pull-left' style='font-weight:bold;font-size:20px;'><i>Jean-Paul Wiseur</i></div>" +
