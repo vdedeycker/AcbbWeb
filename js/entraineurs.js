@@ -6,7 +6,7 @@ document.write(`
   <!-- Victor Libbrecht -->
   <div class="row">
     <div class="col-md-5">
-      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images\\photo.png"/>
+      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images/personnes/provisoire.png"/>
     </div>
     <div class="col-md-7">
       <span class="pull-left" style="font-weight:bold;font-size:20px;">
@@ -31,7 +31,7 @@ document.write(`
   <!-- Nicolas Libbrecht -->
   <div class="row">
     <div class="col-md-5">
-      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images\\LB.png"/>
+      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images/personnes/libbrecht_n.png"/>
     </div>
     <div class="col-md-7">
       <span class="pull-left" style="font-weight:bold;font-size:20px;">
@@ -56,7 +56,7 @@ document.write(`
   <!-- Corentin Campener -->
   <div class="row">
     <div class="col-md-5">
-      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images\\photo.png"/>
+      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images/personnes/provisoire.png"/>
     </div>
     <div class="col-md-7">
       <span class="pull-left" style="font-weight:bold;font-size:20px;">
@@ -83,7 +83,7 @@ document.write(`
   <!-- Kévin Brouillard -->
   <div class="row">
     <div class="col-md-5">
-      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images\\KV.png"/>
+      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images/personnes/brouillard_k.png"/>
     </div>
     <div class="col-md-7">
       <span class="pull-left" style="font-weight:bold;font-size:20px;">
@@ -110,7 +110,7 @@ document.write(`
   <!-- Sébastien Colmant-Midol -->
   <div class="row">
     <div class="col-md-5">
-      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images\\photo.png"/>
+      <img class="pull-right" style="width:70%;max-width:70px; max-height:100px;" src="images/personnes/provisoire.png"/>
     </div>
     <div class="col-md-7">
       <span class="pull-left" style="font-weight:bold;font-size:20px;">

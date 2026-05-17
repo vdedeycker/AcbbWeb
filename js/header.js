@@ -20,12 +20,7 @@
 "        <li><a href='entrainements.html'>Entraînements</a></li>" +
 "        <li><a href='affiliations.html'>Affiliations</a></li>" +
 "        <li><a href='vetements.html'>Vêtements</a></li>" +
-"        <li><a href='documents/2024/Reglement_ROI.pdf' target='_blank'>Règlement d'ordre intérieur</a></li>" +
-/*
-"        <li><a href='competitions.html'>Compétitions</a></li>" +
-"        <li><a href='resultats.html'>Résultats</a></li>" +
-*/
-
+"        <li><a href='documents/2025-2026/Reglement_ROI.pdf' target='_blank'>Règlement d'ordre intérieur</a></li>" +
 "      </ul>" +
 "    </div>" +
 "  </div>" +
